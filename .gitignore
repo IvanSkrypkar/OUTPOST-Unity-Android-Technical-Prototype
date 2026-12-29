@@ -32,3 +32,11 @@ Thumbs.db
 # Never commit local Android signing credentials
 *.keystore
 *.jks
+
+# Android build artifacts
+*.apk
+*.aab
+
+# Local game saves (if stored inside project)
+Saves/
+**/Saves/
